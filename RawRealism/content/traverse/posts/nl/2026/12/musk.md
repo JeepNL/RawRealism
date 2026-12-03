@@ -21,7 +21,7 @@
 
 Tesla! (*of de VVD, maar dat voor later ...*)
 
-Ja Tesla dus. En ja, die elektrische kutkar van Musk. Ook wel <a class="text-link" href="https://en.wikipedia.org/wiki/Swasticar" title="Swasticar" target="_blank">**Swasticar**</a> genoemd. Wist je niet ... Toch? Toch!
+Ja Tesla dus. En ja, die elektrische kutkar van Musk. Ook wel <a class="text-link" href="https://en.wikipedia.org/wiki/Swasticar" title="Swasticar" target="_blank">Swasticar</a> genoemd. Wist je niet ... Toch? Toch!
 
 Doe lekker wat je wil, maar er zijn dus mensen die zo'n ding kopen omdat ze met de wereld of het milieu begaan zijn.
 
