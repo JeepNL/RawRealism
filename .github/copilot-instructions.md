@@ -1,6 +1,6 @@
 IDE is Visual Studio 2026 Insiders with always the very latest Preview.
 
-I'm using .NET 10 Preview SDK and C# 14 for my projects.
+I'm using .NET 11 SDK and C# 15 for my projects.
 
 I always use the latest versions of Nuget / Github libraries and repos.
 

@@ -115,6 +115,18 @@ p {
     border-radius: 4px;
 }
 
+.text-link {
+    color: #005577;
+    font-family: 'Source Serif 4', serif;
+    text-decoration: underline;
+    transition: all 0.2s ease-in-out;
+}
+
+    .text-link:hover {
+        text-decoration: none;
+        color: #003f5c;
+    }
+
 /* ====== LINKS ====== */
 a {
     color: #005577;
