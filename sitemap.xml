@@ -1,6 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://rawrealism.com/archief/2026/12/musk</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://rawrealism.com/archief/2026/10/bevolkingsonderzoek-darmkanker-coloscopie-en-chatgpt</loc>
     <lastmod>2026-10-16</lastmod>
   </url>
@@ -53,15 +57,11 @@
     <lastmod>2025-06-27</lastmod>
   </url>
   <url>
-    <loc>https://rawrealism.com/pages/en/privacy</loc>
-    <lastmod>2025-06-19</lastmod>
-  </url>
-  <url>
-    <loc>https://rawrealism.com/pages/nl/privacy</loc>
-    <lastmod>2025-06-19</lastmod>
-  </url>
-  <url>
     <loc>https://rawrealism.com/pages/en/contact</loc>
+    <lastmod>2025-06-19</lastmod>
+  </url>
+  <url>
+    <loc>https://rawrealism.com/pages/en/privacy</loc>
     <lastmod>2025-06-19</lastmod>
   </url>
   <url>
@@ -69,16 +69,20 @@
     <lastmod>2025-06-19</lastmod>
   </url>
   <url>
-    <loc>https://rawrealism.com/pages/nl/rss</loc>
-    <lastmod>2025-06-09</lastmod>
+    <loc>https://rawrealism.com/pages/nl/privacy</loc>
+    <lastmod>2025-06-19</lastmod>
   </url>
   <url>
     <loc>https://rawrealism.com/pages/en/rss</loc>
     <lastmod>2025-06-09</lastmod>
   </url>
   <url>
+    <loc>https://rawrealism.com/pages/nl/rss</loc>
+    <lastmod>2025-06-09</lastmod>
+  </url>
+  <url>
     <loc>https://rawrealism.com/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://rawrealism.com/404</loc>
